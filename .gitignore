@@ -59,3 +59,10 @@ checkpoints/
 !.env.example
 *.pem
 *.key
+
+# LUCAS dataset (raw downloads are re-downloadable)
+data/lucas/*.csv
+!data/lucas/multi_label_samples.csv
+
+# Generated notebook figures
+multi_label_images/
