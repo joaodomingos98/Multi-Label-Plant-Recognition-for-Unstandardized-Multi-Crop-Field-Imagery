@@ -1,0 +1,41 @@
+# Genus-level plant label space
+
+Merged from species found in Svensk Kolinlagring farmer's photos and label_space.md - Jordbruksverket.
+
+- Note: `Poaceae` is retained as a family-level group, not a genus.
+
+| Genus (Latin) | Species / group (Latin) | English | Swedish |
+|---|---|---|---|
+| **Achillea** |  *Achillea millefolium* | Yarrow | Rölleka |
+| **Avena** |  *Avena sativa* | Oats | Havre |
+| **Beta** |  *Beta vulgaris* | Sugar beet | Sockerbeta |
+| **Brassica** |  *Brassica napus* | Rapeseed | Raps |
+|  |  *Brassica rapa* | Turnip | Nepa |
+| **Carum** |  *Carum carvi* | Caraway | Kummin |
+| **Chenopodium** |  *Chenopodium album* | Fat hen | Svinmålla |
+| **Cirsium** |  *Cirsium arvense* | Creeping thistle | Åkertistel |
+| **Elymus** |  *Elymus repens* | Couch grass | Kvickrot |
+| **Fagopyrum** |  *Fagopyrum esculentum* | Buckwheat | Bovete |
+| **Fragaria** |  *Fragaria vesca* | Wild strawberry | Smultron |
+| **Hordeum** |  *Hordeum vulgare* | Barley | Korn |
+| **Lotus** |  *Lotus corniculatus* | Bird's-foot trefoil | Käringtand |
+| **Lolium** |  *Lolium perenne* | Ryegrass | Rajgräs |
+| **Malus** |  *Malus domestica* | Apple | Äpple |
+| **Medicago** |  *Medicago sativa* | Lucerne / Alfalfa | Blålusern |
+| **Phacelia** |  *Phacelia tanacetifolia* | Phacelia | Facelia |
+| **Phleum** |  *Phleum pratense* | Timothy | Timotej |
+| **Pisum** |  *Pisum sativum* | Field pea | Fältärt |
+| **Poaceae** (family) |  *Poaceae* | Grasses | Gräs |
+| **Raphanus** |  *Raphanus sativus* | Oil radish | Oljerättika |
+| **Secale** |  *Secale cereale* | Rye | Råg |
+| **Sinapis** |  *Sinapis alba* | White mustard | Vitsenap |
+| **Solanum** |  *Solanum tuberosum* | Potato | Potatis |
+| **Stellaria** |  *Stellaria media* | Common chickweed | Våtarv |
+| **Taraxacum** |  *Taraxacum officinale* | Dandelion | Maskros |
+| **Triticum** |  *Triticum aestivum* | Common wheat | Vete |
+| **Trifolium** |  *Trifolium hybridum* | Alsike clover | Alsikeklöver |
+|  |  *Trifolium incarnatum* | Crimson clover | Innklöver |
+|  |  *Trifolium pratense* | Red clover | Rödklöver |
+|  |  *Trifolium repens* | White clover | Vitklöver |
+| **Vicia** |  *Vicia sativa* | Vetch | Vicker |
+|  |  *Vicia villosa* | Hairy vetch | Luddvicker |
