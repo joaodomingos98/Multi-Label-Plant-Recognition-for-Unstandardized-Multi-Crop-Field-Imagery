@@ -1,8 +1,8 @@
 # Genus-level plant label space
 
-Merged from species found in Svensk Kolinlagring farmer's photos and label_space.md - Jordbruksverket.
+Collection of all the plant genera found in Svensk Kolinlagring farmer's photos and Jordbruksverket crop codes.
 
-- Note: `Poaceae` is retained as a family-level group, not a genus.
+Note: `Poaceae` is retained as a family-level group, not a genus.
 
 | Genus (Latin) | Species / group (Latin) | English | Swedish |
 |---|---|---|---|
