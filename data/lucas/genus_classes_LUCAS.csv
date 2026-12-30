@@ -1,0 +1,13 @@
+genus,code,sk_present
+Avena,B15,true
+Beta,B22,true
+Brassica,B32,true
+Glycine,B33,false
+Hordeum,B13,true
+Helianthus,B31,false
+Secale,B14,true
+Solanum,B21,true
+Triticum,B11,true
+Triticum,B12,true
+Zea,B16,false
+

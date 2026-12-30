@@ -11,13 +11,16 @@ Elymus,Elymus repens,Couch grass,Kvickrot
 Fagopyrum,Fagopyrum esculentum,Buckwheat,Bovete
 Fragaria,Fragaria vesca,Wild strawberry,Smultron
 Hordeum,Hordeum vulgare,Barley,Korn
+Knautia,Knautia,Scabious,Vädd
 Lotus,Lotus corniculatus,Bird's-foot trefoil,Käringtand
 Lolium,Lolium perenne,Ryegrass,Rajgräs
+Lupinus,Lupinus,Lupins,Lupiner
 Malus,Malus domestica,Apple,Äpple
 Medicago,Medicago sativa,Lucerne / Alfalfa,Blålusern
 Phacelia,Phacelia tanacetifolia,Phacelia,Facelia
 Phleum,Phleum pratense,Timothy,Timotej
 Pisum,Pisum sativum,Field pea,Fältärt
+Plantago,Plantago,Plantains,Kämpar
 Poaceae,Poaceae,Grasses,Gräs
 Raphanus,Raphanus sativus,Oil radish,Oljerättika
 Secale,Secale cereale,Rye,Råg
@@ -27,8 +30,10 @@ Stellaria,Stellaria media,Common chickweed,Våtarv
 Taraxacum,Taraxacum officinale,Dandelion,Maskros
 Triticum,Triticum aestivum,Common wheat,Vete
 Trifolium,Trifolium hybridum,Alsike clover,Alsikeklöver
-Trifolium,Trifolium incarnatum,Crimson clover,Innklöver
+Trifolium,Trifolium incarnatum,Crimson clover,Blodklöver
 Trifolium,Trifolium pratense,Red clover,Rödklöver
 Trifolium,Trifolium repens,White clover,Vitklöver
+Vicia,Vicia faba,Faba bean,Bondböna
 Vicia,Vicia sativa,Vetch,Vicker
 Vicia,Vicia villosa,Hairy vetch,Luddvicker
+Vitis,Vitis,Grapevines,Vinrankor

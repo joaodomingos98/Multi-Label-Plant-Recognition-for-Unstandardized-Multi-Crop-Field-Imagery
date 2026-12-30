@@ -60,9 +60,11 @@ checkpoints/
 *.pem
 *.key
 
+# SK data
+data/SK/farmers_photos*
+
 # LUCAS dataset (raw downloads are re-downloadable)
-data/lucas/*.csv
-!data/lucas/multi_label_samples.csv
+data/LUCAS/lucasvision_MMEC_trainok.csv
 
 # Generated notebook figures
 multi_label_images/
