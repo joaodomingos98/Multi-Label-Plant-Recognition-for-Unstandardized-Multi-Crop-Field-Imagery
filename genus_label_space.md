@@ -32,7 +32,7 @@ Legend: `*` = imported from LUCAS Vision dataset (not present in SK data).
 | **Phleum** |  *Phleum pratense* | Timothy | Timotej |
 | **Pisum** |  *Pisum sativum* | Field pea | Fältärt |
 | **Plantago** |  *Plantago* | Plantains | Kämpar |
-| **Poaceae** (family) |  *Poaceae* | Grasses | Gräs |
+| **Other Poaceae** (family) |  *Poaceae* | Grasses | Gräs |
 | **Raphanus** |  *Raphanus sativus* | Oil radish | Oljerättika |
 | **Secale** |  *Secale cereale* | Rye | Råg |
 | **Sinapis** |  *Sinapis alba* | White mustard | Vitsenap |
